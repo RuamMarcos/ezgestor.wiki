@@ -2,7 +2,10 @@
 
 O **EzGestor** é uma solução de gestão empresarial integrada, projetada para atender às necessidades de micro, pequenas e médias empresas. A plataforma, acessível via web e aplicativo móvel, centraliza e automatiza processos essenciais como gestão de vendas, controle de estoque e fluxo de caixa, fornecendo aos gestores uma visão completa e em tempo real do negócio para impulsionar o crescimento e a competitividade no mercado.
 
-<img width="400" height="400" alt="Logo - EzGestor" src="https://github.com/user-attachments/assets/f7da447a-2494-4b76-ae00-b3f73c82c25c" />
+<br>
+<p align="center">
+  <img width="600" height="600" alt="Logo - EzGestor" src="https://github.com/user-attachments/assets/f7da447a-2494-4b76-ae00-b3f73c82c25c" style="border-radius: 20px;" />
+</p>
 
 <br>
 
