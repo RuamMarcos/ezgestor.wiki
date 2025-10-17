@@ -8,87 +8,18 @@ Nesta página, detalhamos a estrutura fundamental do sistema EzGestor, apresenta
 
 Este diagrama define a estrutura das tabelas do banco de dados, seus campos e como elas se conectam entre si.
 
-### Entidades e Atributos
+### Representação Gráfica do Diagrama
 
-* **Empresas**
-    * `id_empresa` (PK, Auto-Incremento)
-    * `nome_fantasia` (Texto)
-    * `razao_social` (Texto)
-    * `cnpj` (Texto, Único)
-    * `data_cadastro` (Data/Hora)
+<img width="1250" height="1120" alt="der_grafico_ezgestor" src="https://github.com/user-attachments/assets/35d33eec-6214-456c-a08b-6726a0214044" />
 
-* **Usuarios**
-    * `id_usuario` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas)
-    * `nome` (Texto)
-    * `email` (Texto, Único)
-    * `senha_hash` (Texto)
-    * `nivel_acesso` (Texto: 'administrador', 'funcionário')
+O **Diagrama de Entidade-Relacionamento (DER)** descreve a estrutura lógica do banco de dados do sistema, estabelecendo como as informações se organizam e se relacionam entre si. Ele define as entidades centrais — como **Empresas, Usuários, Planos, Assinaturas, Produtos, Clientes, Vendas, ItensVenda** e **LançamentosFinanceiros** — e suas interdependências, garantindo a coerência e integridade dos dados ao longo de todo o ciclo de operação do software.
 
-* **Planos**
-    * `id_plano` (PK, Auto-Incremento)
-    * `nome` (Texto: 'Econômico', 'Padrão', 'Avançado')
-    * `preco_mensal` (Decimal)
+No centro do modelo está a entidade **Empresa**, que funciona como base para todas as demais. Cada empresa possui uma **Assinatura**, vinculada a um **Plano**, o que reflete o tipo de serviço contratado e seu estado atual (ativa, inadimplente ou cancelada). Além disso, uma empresa pode possuir diversos **Usuários**, responsáveis por operar o sistema com diferentes níveis de acesso, bem como um conjunto de **Produtos**, **Clientes** e **Vendas** que compõem suas operações comerciais.  
 
-* **Assinaturas**
-    * `id_assinatura` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas, Único)
-    * `id_plano` (FK para Planos)
-    * `data_inicio` (Data)
-    * `data_proximo_pagamento` (Data)
-    * `status` (Texto: 'ativa', 'inadimplente', 'cancelada')
+As relações entre as demais entidades reforçam a lógica de negócio do sistema: cada **Venda** pertence a uma empresa e pode estar associada a um **Cliente**, ainda que de forma opcional. Uma venda contém múltiplos **ItensVenda**, representando os produtos comercializados naquele pedido, e cada **Produto** pode aparecer em diversos itens de venda ao longo do tempo. Por fim, uma venda pode gerar um **LançamentoFinanceiro**, responsável por registrar as movimentações monetárias da empresa, sejam elas de entrada ou saída.  
 
-* **Produtos**
-    * `id_produto` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas)
-    * `codigo_do_produto` (Texto)
-    * `nome` (Texto)
-    * `preco_venda` (Decimal)
-    * `preco_custo` (Decimal, Opcional)
-    * `quantidade_estoque` (Inteiro)
+Esse modelo garante uma visão completa e integrada das operações empresariais, permitindo rastrear desde o nível de assinatura e plano até as transações financeiras e o controle de estoque. O DER, portanto, não apenas define a estrutura técnica do banco de dados, mas traduz de forma fiel as regras de negócio e o fluxo lógico que sustentam o funcionamento do sistema.
 
-* **Clientes**
-    * `id_cliente` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas)
-    * `nome` (Texto)
-    * `telefone` (Texto, Opcional)
-    * `email` (Texto, Opcional)
-
-* **Vendas**
-    * `id_venda` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas)
-    * `id_cliente` (FK para Clientes, Opcional)
-    * `data_venda` (Data/Hora)
-    * `valor_total` (Decimal)
-    * `forma_pagamento` (Texto)
-    * `status` (Texto: 'concluida', 'cancelada')
-
-* **ItensVenda** (Tabela de ligação)
-    * `id_item_venda` (PK, Auto-Incremento)
-    * `id_venda` (FK para Vendas)
-    * `id_produto` (FK para Produtos)
-    * `quantidade` (Inteiro)
-    * `preco_unitario_na_venda` (Decimal)
-
-* **LancamentosFinanceiros**
-    * `id_lancamento` (PK, Auto-Incremento)
-    * `id_empresa` (FK para Empresas)
-    * `id_venda` (FK para Vendas, Opcional)
-    * `descricao` (Texto)
-    * `valor` (Decimal)
-    * `tipo` (Texto: 'entrada', 'saida')
-    * `data_lancamento` (Data)
-    * `categoria` (Texto)
-
-### Relacionamentos (Cardinalidade)
-
-* Uma **Empresa** possui uma **Assinatura**.
-* Uma **Empresa** pode ter muitos **Usuarios**, **Produtos**, **Clientes** e **Vendas**.
-* Um **Plano** pode estar em muitas **Assinaturas**.
-* Uma **Venda** é feita para um **Cliente** (opcional).
-* Uma **Venda** possui muitos **ItensVenda**.
-* Um **Produto** pode estar em muitos **ItensVenda**.
-* Uma **Venda** pode gerar um **LancamentoFinanceiro**.
 
 ---
 
