@@ -54,6 +54,8 @@ Por fim, o **LançamentoFinanceiro** documenta as movimentações monetárias re
 
 ---
 
-<p align="center">
+<p align="right">
   <i>“Modelar bem é compreender o sistema antes de construí-lo.”</i>
 </p>
+
+_Diagramas modelados [aqui](https://app.diagrams.net/)._
