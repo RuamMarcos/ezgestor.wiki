@@ -27,47 +27,15 @@ Esse modelo garante uma visão completa e integrada das operações empresariais
 
 A seguir, a descrição das classes que compõem o sistema, seus atributos, métodos e relacionamentos.
 
-* **Classe: Empresa**
-    * **Atributos:** `id_empresa` (int), `nome_fantasia` (str), `razao_social` (str), `cnpj` (str), `data_cadastro` (datetime)
-    * **Relacionamentos:**
-        * `assinatura`: Assinatura (Composição, 1-para-1)
-        * `usuarios`: List[Usuario] (Agregação, 1-para-N)
-        * `produtos`: List[Produto] (Agregação, 1-para-N)
-        * `clientes`: List[Cliente] (Agregação, 1-para-N)
-        * `vendas`: List[Venda] (Agregação, 1-para-N)
-    * **Métodos:** `adicionar_usuario()`, `adicionar_produto()`, `registrar_venda()`, `gerar_relatorio_financeiro()`
+<img width="701" height="867" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/8d39cedb-a2ad-44a4-82b3-4998b8427c04" />
 
-* **Classe: Usuario**
-    * **Atributos:** `id_usuario` (int), `nome` (str), `email` (str), `_senha_hash` (str), `nivel_acesso` (str)
-    * **Relacionamentos:** `empresa`: Empresa (Associação, N-para-1)
-    * **Métodos:** `autenticar()`, `alterar_senha()`, `tem_permissao()`
+# Relacionamentos em diagramas de classe
 
-* **Classe: Plano**
-    * **Atributos:** `id_plano` (int), `nome` (str), `preco_mensal` (float)
+<img width="207" height="232" alt="image" src="https://github.com/user-attachments/assets/f9659e1a-7955-4677-bbfd-91df8969053b" />
 
-* **Classe: Assinatura**
-    * **Atributos:** `id_assinatura` (int), `data_inicio` (date), `data_proximo_pagamento` (date), `status` (str), `meses_ativos` (int)
-    * **Relacionamentos:** `plano`: Plano (Associação, N-para-1)
-    * **Métodos:** `renovar()`, `cancelar()`, `esta_ativa()`
 
-* **Classe: Produto**
-    * **Atributos:** `id_produto` (int), `codigo_do_produto` (str), `nome` (str), `preco_venda` (float), `preco_custo` (float), `quantidade_estoque` (int)
-    * **Métodos:** `atualizar_estoque()`, `esta_com_estoque_baixo()`
+O **Diagrama de Classes** representa de forma visual a estrutura do sistema orientado a objetos, exibindo suas classes, atributos, métodos e a forma como essas classes se relacionam entre si. Ele é uma das partes centrais da modelagem UML (Unified Modeling Language) e serve para traduzir a lógica do software em um formato compreensível tanto para desenvolvedores quanto para quem deseja entender a arquitetura do sistema sem precisar analisar o código diretamente. Por meio desse diagrama, é possível observar como os componentes do sistema interagem, quais entidades dependem umas das outras e de que maneira os dados e comportamentos estão organizados. Assim, o diagrama de classes funciona como um mapa estrutural do projeto, permitindo planejamento, manutenção e expansão do software de maneira mais segura e coerente.
 
-* **Classe: Cliente**
-    * **Atributos:** `id_cliente` (int), `nome` (str), `telefone` (str), `email` (str)
+Neste modelo, a classe **Empresa** atua como o ponto central da estrutura, sendo responsável por agrupar todos os elementos operacionais do sistema. Ela mantém relações de composição e agregação com outras classes, como **Assinatura**, **Usuário**, **Produto**, **Cliente** e **Venda**, refletindo o vínculo entre a empresa e seus recursos internos. A classe **Usuário** associa-se à empresa, representando os indivíduos que operam o sistema com diferentes níveis de acesso e permissões. A **Assinatura** conecta-se a um **Plano**, definindo o tipo de serviço contratado e suas condições de pagamento, enquanto a **Venda** estabelece relação direta com **Cliente** e **ItemVenda**, compondo o processo comercial. Já **Produto** e **ItemVenda** expressam o fluxo de mercadorias, e o **LançamentoFinanceiro** registra os movimentos monetários decorrentes dessas operações.  
 
-* **Classe: Venda**
-    * **Atributos:** `id_venda` (int), `data_venda` (datetime), `valor_total` (float), `forma_pagamento` (str), `status` (str)
-    * **Relacionamentos:**
-        * `cliente`: Cliente (Associação, N-para-1, opcional)
-        * `itens`: List[ItemVenda] (Composição, 1-para-N)
-    * **Métodos:** `adicionar_item()`, `calcular_total()`, `finalizar_venda()`
-
-* **Classe: ItemVenda**
-    * **Atributos:** `quantidade` (int), `preco_unitario_na_venda` (float)
-    * **Relacionamentos:** `produto`: Produto (Associação, 1-para-1)
-
-* **Classe: LancamentoFinanceiro**
-    * **Atributos:** `id_lancamento` (int), `descricao` (str), `valor` (float), `tipo` (str), `data_lancamento` (date), `categoria` (str)
-    * **Relacionamentos:** `venda`: Venda (Associação, 1-para-1, opcional)
+Esse diagrama, portanto, não apenas organiza as classes do sistema, mas traduz as regras de negócio em estrutura lógica, permitindo entender como o software gerencia empresas, vendas, assinaturas e finanças de forma integrada. Ele fornece uma visão completa das responsabilidades de cada classe e das relações entre elas, facilitando tanto o desenvolvimento quanto a documentação técnica do projeto.
