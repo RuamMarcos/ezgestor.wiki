@@ -15,6 +15,3 @@
 - [Vídeo Pitch do EzGestor](Vídeo-Pitch-do-EzGestor)
 - [Protótipo Navegável (Figma)](https://www.figma.com) <!-- substitua pelo link real, se quiser -->
 
-## 🔎 Úteis
-- [Links Essenciais](Links-Essenciais)
-- **Clonar esta wiki**: `git clone https://github.com/RuamMarcos/ezgestor.wiki.git`
