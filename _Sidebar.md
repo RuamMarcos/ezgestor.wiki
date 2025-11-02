@@ -14,6 +14,7 @@
 	- 📑 [Relatório Iteração 1](concertando-readme/relatorios/iteracao_1.md)
 	- 📑 [Relatório Iteração 2](concertando-readme/relatorios/iteracao_2.md)
 	- 📑 [Relatório Iteração 3](concertando-readme/relatorios/iteracao_3.md)
+	- 📑 [Relatório Iteração 4](concertando-readme/relatorios/iteracao_4.md)
 
 ---
 

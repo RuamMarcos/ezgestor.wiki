@@ -27,35 +27,42 @@ UFT - Curso de Ciências da Computação - Projeto de Sistemas 2025.2
 
 ## 🧭 Sumário
 
-- [Visão Geral](#visao-geral)
-
-- [1. Desafio Autêntico em um Mercado Dinâmico](#1-desafio-autentico-em-um-mercado-dinamico)
-    - [1.1 Contextualização do Mercado](#11-contextualizacao-do-mercado)
+- [🚀 Proposta de Projeto: Sistema Integrado de Gestão Empresarial](#-proposta-de-projeto-sistema-integrado-de-gestão-empresarial)
+  - [👥 Equipe:](#-equipe)
+  - [🎓 Instituição:](#-instituição)
+  - [🧭 Sumário](#-sumário)
+- [🌎 Visão Geral](#-visão-geral)
+- [🎯 1. Desafio Autêntico em um Mercado Dinâmico](#-1-desafio-autêntico-em-um-mercado-dinâmico)
+    - [1.1 Contextualização do Mercado](#11-contextualização-do-mercado)
     - [1.2 Dores dos empreendedores](#12-dores-dos-empreendedores)
-    - [1.3 Consequências da não ação para empreendedores](#13-consequencias-da-nao-acao-para-empreendedores)
-    - [1.4 É um problema válido](#14-e-um-problema-valido)
-    - [1.5 Deficiências das atuais soluções](#15-deficiencias-das-atuais-solucoes)
-        - [1.5.1 Problemas com Interface Intuitiva (Usabilidade)](#151-problemas-com-interface-intuitiva-usabilidade)
-        - [1.5.2 Serviços Integrados](#152-servicos-integrados)
-
-- [2. Uma Ferramenta: Eficiente, Rápida e Acessível](#2-uma-ferramenta-eficiente-rapida-e-acessivel)
-    - [2.1 Descrição da Solução](#21-descricao-da-solucao)
+    - [1.3 Consequências da não ação para empreendedores](#13-consequências-da-não-ação-para-empreendedores)
+    - [1.4 É um problema válido](#14-é-um-problema-válido)
+    - [1.5 Deficiências das atuais soluções](#15-deficiências-das-atuais-soluções)
+      - [1.5.1 Problemas com Interface Intuitiva (Usabilidade)](#151-problemas-com-interface-intuitiva-usabilidade)
+      - [1.5.2 Serviços Integrados](#152-serviços-integrados)
+- [💡 2. Uma Ferramenta: Eficiente, Rápida e Acessível](#-2-uma-ferramenta-eficiente-rápida-e-acessível)
+    - [2.1 Descrição da Solução](#21-descrição-da-solução)
     - [2.2 Diferenciais](#22-diferenciais)
-    - [2.3 Análise SWOT/FOFA](#23-analise-swotfofa)
-    - [2.4 Projeções de Mercado e Rentabilidade](#24-projecoes-de-mercado-e-rentabilidade)
-        - [2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)](#241-analise-de-mercado-o-tamanho-da-oportunidade-tam-sam-som)
-        - [2.4.2 Estimativas de Faturamento e Rentabilidade](#242-estimativas-de-faturamento-e-rentabilidade)
-    - [2.5 Conclusão (Financeira)](#25-conclusao-financeira)
-
-- [3. Validação e Oportunidade: Por que agora faz sentido](#3-validacao-e-oportunidade-por-que-agora-faz-sentido)
-    - [3.1 O Timing Perfeito: A Convergência de Fatores](#31-o-timing-perfeito-a-convergencia-de-fatores)
-    - [3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas](#32-um-projeto-de-impacto-social-alem-da-planilha-de-vendas)
-    - [3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível](#33-inovacao-com-proposito-resolvendo-dores-reais-com-tecnologia-acessivel)
-
-- [Referências](#referencias)
+    - [2.3 Análise SWOT/FOFA](#23-análise-swotfofa)
+    - [2.4 Projeções de Mercado e Rentabilidade](#24-projeções-de-mercado-e-rentabilidade)
+      - [2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)](#241-análise-de-mercado-o-tamanho-da-oportunidade-tam-sam-som)
+        - [2.4.1.1 TAM (Mercado Total Endereçável)](#2411-tam-mercado-total-endereçável)
+        - [2.4.1.2 SAM (Mercado Endereçável Disponível)](#2412-sam-mercado-endereçável-disponível)
+        - [2.4.1.3 SOM (Mercado Obtido Alcançável)](#2413-som-mercado-obtido-alcançável)
+        - [**2.4.1.4 Metas de Crescimento de Usuários (Foco em Palmas)**](#2414-metas-de-crescimento-de-usuários-foco-em-palmas)
+      - [2.4.2 Estimativas de Faturamento e Rentabilidade](#242-estimativas-de-faturamento-e-rentabilidade)
+        - [**2.4.2.1 Custos de Desenvolvimento Inicial e de Manutenção Contínua**](#2421-custos-de-desenvolvimento-inicial-e-de-manutenção-contínua)
+        - [**2.4.2.2 Viabilidade Financeira**](#2422-viabilidade-financeira)
+    - [2.5 Conclusão (Financeira)](#25-conclusão-financeira)
+- [🌟 3. Validação e Oportunidade: Por que agora faz sentido](#-3-validação-e-oportunidade-por-que-agora-faz-sentido)
+    - [3.1 O Timing Perfeito: A Convergência de Fatores](#31-o-timing-perfeito-a-convergência-de-fatores)
+    - [3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas](#32-um-projeto-de-impacto-social-além-da-planilha-de-vendas)
+    - [3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível](#33-inovação-com-propósito-resolvendo-dores-reais-com-tecnologia-acessível)
+- [Referências](#referências)
 
 ---
 
+<a id="visao-geral"></a>
 # 🌎 Visão Geral
 
 A alta taxa de mortalidade de empresas no Brasil, especialmente entre MEIs e microempresas, está intimamente ligada à má gestão e à falta de preparo financeiro. Apesar do grande número de novos negócios formalizados anualmente, muitos operam com ferramentas fragmentadas e processos manuais. 
@@ -66,10 +73,12 @@ O projeto propõe uma solução de gestão empresarial integrada, acessível via
 
 ---
 
+<a id="1-desafio-autentico-em-um-mercado-dinamico"></a>
 # 🎯 1. Desafio Autêntico em um Mercado Dinâmico
 
 Este capítulo aprofunda a análise de um problema real e latente no mercado brasileiro: a alta taxa de mortalidade de micro e pequenas empresas devido à gestão ineficiente. Abordaremos a validação desse problema, contextualizando o mercado atual, as dores vivenciadas por empreendedores e as consequências da inação. Além disso, destacaremos as deficiências das soluções existentes, preparando o terreno para a apresentação da nossa proposta inovadora.
 
+<a id="11-contextualizacao-do-mercado"></a>
 ### 1.1 Contextualização do Mercado
 
 Empreender no Brasil é como navegar em mar aberto: milhões embarcam, mas poucos possuem os instrumentos corretos. O cenário atual demonstra um mercado intenso, ágil e predominantemente composto por pequenos negócios:
@@ -91,6 +100,7 @@ Empreender no Brasil é como navegar em mar aberto: milhões embarcam, mas pouco
 
 O problema está claro: o pequeno empreendedor vende por múltiplos canais, mas opera com ferramentas fragmentadas. Falta integração e automação entre vendas, estoque, financeiro e fiscal, causando rupturas, retrabalho e perda de margem. Num mercado que se renova aos milhares mensalmente, organizar o essencial é a vantagem competitiva imediata.
 
+<a id="12-dores-dos-empreendedores"></a>
 ### 1.2 Dores dos empreendedores
 
 A jornada empreendedora no Brasil, embora iniciada com entusiasmo, rapidamente esbarra em obstáculos severos. As principais dores relatadas são:
@@ -105,6 +115,7 @@ A jornada empreendedora no Brasil, embora iniciada com entusiasmo, rapidamente e
 
 Sem apoio e estrutura, esses desafios tornam-se intransponíveis para muitos.
 
+<a id="13-consequencias-da-nao-acao-para-empreendedores"></a>
 ### 1.3 Consequências da não ação para empreendedores
 
 A ineficiência administrativa gera um ciclo vicioso de perdas:
@@ -121,6 +132,7 @@ A ineficiência administrativa gera um ciclo vicioso de perdas:
 * **Frustração com Ferramentas:** Muitos ERPs atuais são percebidos como um "Excel mais bonito", que não resolvem problemas reais como desperdício ou alertas inteligentes.
     * *[(Fonte: Reddit – Empreendedorismo)](https://www.reddit.com/r/empreendedorismo/comments/1i0fqyt?utm_source=chatgpt.com)*
 
+<a id="14-e-um-problema-valido"></a>
 ### 1.4 É um problema válido
 
 Sim, o problema é validado por dados concretos. O empreendedorismo brasileiro cresce, mas enfrenta alta fragilidade na gestão.
@@ -130,10 +142,12 @@ Sim, o problema é validado por dados concretos. O empreendedorismo brasileiro c
 
 Estes dados confirmam: há um mercado ativo, mas carente de soluções acessíveis e modernas para garantir sobrevivência e competitividade.
 
+<a id="15-deficiencias-das-atuais-solucoes"></a>
 ### 1.5 Deficiências das atuais soluções
 
 Apesar da existência de soluções, muitas apresentam limitações que comprometem a eficiência da gestão.
 
+<a id="151-problemas-com-interface-intuitiva-usabilidade"></a>
 #### 1.5.1 Problemas com Interface Intuitiva (Usabilidade)
 
 Muitos sistemas falham no básico da usabilidade. Observa-se inconsistência nas nomenclaturas de telas e interfaces visuais poluídas, contrariando o princípio de "estética e design minimalista". Isso atrapalha a clareza e a agilidade, que são determinantes para ferramentas que visam aumentar a produtividade.
@@ -141,16 +155,19 @@ Muitos sistemas falham no básico da usabilidade. Observa-se inconsistência nas
 > **Relato de usuário:** “A maioria dos sistemas que vejo por aí é cheia de funcionalidades, mas poucos realmente resolvem o que importa no dia a dia de quem empreende.”
 > *(Disponível em [Reddit](https://www.reddit.com/r/empreendedorismo/comments/1jjw4m5/quero_tornar_meu_sistema_realmente_%C3%BAil/), acessado em 16 de Agosto de 2025).*
 
+<a id="152-servicos-integrados"></a>
 #### 1.5.2 Serviços Integrados
 
 A fragmentação é um problema crônico. Algumas ferramentas são ótimas em gestão de estoque, mas falham no financeiro. Outras focam em fluxo de caixa e NF-e, mas não possuem um módulo de estoque robusto. E ainda, há aquelas que se destacam em vendas (PDV), mas carecem de relatórios financeiros detalhados ou integração fiscal.
 
 ---
 
+<a id="2-uma-ferramenta-eficiente-rapida-e-acessivel"></a>
 # 💡 2. Uma Ferramenta: Eficiente, Rápida e Acessível
 
 Dando continuidade à análise dos levantamentos, este capítulo detalha a solução proposta para a carência de gestão eficiente. Propomos o desenvolvimento de um software inovador, concebido para suprir essas necessidades e, simultaneamente, introduzir diferenciais que nos posicionarão de forma destacada no mercado.
 
+<a id="21-descricao-da-solucao"></a>
 ### 2.1 Descrição da Solução
 
 A solução consiste em um **sistema integrado de gestão empresarial (ERP)**, acessível via plataforma web e aplicativo mobile. Ele foi desenvolvido para atender de maneira prática e ágil às demandas de micro, pequenas e médias empresas que atuam com vendas, estoque e atendimento.
@@ -164,6 +181,7 @@ A plataforma centraliza e automatiza processos essenciais, oferecendo ao gestor 
 
 Trata-se de uma ferramenta robusta e fácil de usar, que otimiza a rotina administrativa e fornece inteligência estratégica para impulsionar o crescimento.
 
+<a id="22-diferenciais"></a>
 ### 2.2 Diferenciais
 
 Nosso projeto destaca-se por uma plataforma unificada que combina tecnologia e simplicidade. Identificando as lacunas das soluções atuais, apresentamos os seguintes diferenciais:
@@ -175,6 +193,7 @@ Nosso projeto destaca-se por uma plataforma unificada que combina tecnologia e s
 
 Em síntese, o projeto automatiza tarefas, potencializa a eficiência operacional e fortalece a comunicação com clientes, consolidando-se como ferramenta estratégica para o crescimento sustentável.
 
+<a id="23-analise-swotfofa"></a>
 ### 2.3 Análise SWOT/FOFA
 
 A análise SWOT (Strengths, Weakness, Opportunities and Threats) / FOFA (Forças, Oportunidades, Fraquezas e Ameaças) é uma ferramenta estratégica essencial. Ela permite avaliar a posição da empresa, identificando pontos fortes e fracos internos, bem como oportunidades e ameaças externas. Este diagnóstico serve para direcionar decisões e desenvolver um plano de ação robusto (SEBRAE, 2013).
@@ -190,10 +209,12 @@ A análise SWOT elaborada para nosso sistema evidencia o seguinte:
 
 De forma geral, esta análise fornece uma base estratégica sólida, permitindo priorizar ações que fortaleçam nossas vantagens, mitiguem limitações e aproveitem as oportunidades de adoção digital.
 
+<a id="24-projecoes-de-mercado-e-rentabilidade"></a>
 ### 2.4 Projeções de Mercado e Rentabilidade
 
 Para dimensionar a oportunidade, realizamos uma análise de mercado detalhada (TAM, SAM, SOM) e projeções financeiras.
 
+<a id="241-analise-de-mercado-o-tamanho-da-oportunidade-tam-sam-som"></a>
 #### 2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)
 
 O mercado para sistemas de gestão no Brasil é vasto, especialmente no segmento de MPEs.
@@ -240,6 +261,7 @@ A tabela a seguir detalha a projeção de crescimento, visando 265 usuários em 
 
 Esta abordagem faseada minimiza riscos, permite crescimento sustentável e cria uma base sólida para a expansão.
 
+<a id="242-estimativas-de-faturamento-e-rentabilidade"></a>
 #### 2.4.2 Estimativas de Faturamento e Rentabilidade
 
 O desenvolvimento visa suportar inicialmente 10.000 usuários, com produção estimada em um semestre letivo.
@@ -308,6 +330,7 @@ Para atingir a receita alvo de R$ 9.570/mês:
 | **Plano Padrão** | **319** |
 | **Plano Avançado** | **192** |
 
+<a id="25-conclusao-financeira"></a>
 ### 2.5 Conclusão (Financeira)
 
 Considerando a capacidade planejada de 10.000 usuários e um custo fixo de R$ 3.570, a meta de receita de R$ 9.570/mês (incluindo lucro) é altamente viável.
@@ -318,10 +341,12 @@ Pontos futuros a explorar incluem gastos variáveis, como campanhas de marketing
 
 ---
 
+<a id="3-validacao-e-oportunidade-por-que-agora-faz-sentido"></a>
 # 🌟 3. Validação e Oportunidade: Por que agora faz sentido
 
 A proposta desta solução transcende a criação de um simples software. Ela representa uma intervenção estratégica no ecossistema de micro e pequenas empresas (MPEs) do Brasil, alinhada a um momento único de transformação digital e ascensão do jovem empreendedor. Argumentamos que nosso projeto é válido por sua viabilidade técnica, de mercado e, principalmente, por seu potencial de impacto social.
 
+<a id="31-o-timing-perfeito-a-convergencia-de-fatores"></a>
 ### 3.1 O Timing Perfeito: A Convergência de Fatores
 
 O sucesso de uma inovação depende do seu *timing*. Nossa solução chega na confluência de três tendências macroeconômicas e sociais:
@@ -334,6 +359,7 @@ O sucesso de uma inovação depende do seu *timing*. Nossa solução chega na co
 
 Nossa solução se posiciona exatamente na interseção desses três movimentos.
 
+<a id="32-um-projeto-de-impacto-social-alem-da-planilha-de-vendas"></a>
 ### 3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas
 
 O impacto da nossa solução se manifesta de forma direta e multiplicadora:
@@ -344,6 +370,7 @@ O impacto da nossa solução se manifesta de forma direta e multiplicadora:
 
 * **Geração de Autonomia e Protagonismo Jovem:** Ao simplificar a burocracia, liberamos o tempo do jovem empreendedor para focar no estratégico: inovar e atender o cliente. Fomentamos a autoconfiança e mostramos que é possível construir uma trajetória de sucesso.
 
+<a id="33-inovacao-com-proposito-resolvendo-dores-reais-com-tecnologia-acessivel"></a>
 ### 3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível
 
 A verdadeira inovação reside em como a tecnologia gera impacto social direto na vida do jovem empreendedor e sua comunidade.
@@ -360,6 +387,7 @@ Acreditamos que esta proposta representa uma oportunidade ímpar de investimento
 
 ---
 
+<a id="referencias"></a>
 # Referências
 
 *(Esta seção deve conter a lista formal de todas as fontes citadas no documento, como Sebrae, IBGE, gov.br, Serasa, etc.)*
