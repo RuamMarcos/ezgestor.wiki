@@ -41,6 +41,4 @@ Este projeto foi desenvolvido como trabalho final da disciplina de **Projeto de 
 
 <br><br>
 
-## 🧭 Navegação:
-
-Use a barra de navegação lateral para acessar as demais páginas. 🚀🚀 
+> _“O que não é sistematizado, cedo ou tarde, se perde no caos.” — Peter Drucker_

@@ -14,7 +14,6 @@ Trabalhamos com metodologias ágeis, utilizando o método Scrum para planejar e 
 
 ### Rituais do Scrum
 - Sprint Planning: definição do objetivo da sprint e seleção do backlog da iteração.
-- Daily Scrum: encontro rápido diário para alinhamento de impedimentos e prioridades.
 - Sprint Review: demonstração do incremento e coleta de feedback.
 - Retrospectiva: inspeção do processo e plano de melhorias para a próxima sprint.
 
@@ -27,6 +26,8 @@ Trabalhamos com metodologias ágeis, utilizando o método Scrum para planejar e 
 - Product Backlog e Sprint Backlog mantidos como Issues no GitHub, agrupados por milestone (iteração).
 - Definition of Done (DoD): história revisada, testada e documentada no Wiki quando aplicável.
 
+
+<br><br><br>
 ---
 
 ## 2) Planejamento e Iterações
@@ -52,7 +53,7 @@ Resumo das iterações e links para os relatórios:
     
 -   **RF02 – Dashboard Central**: Apresentar a tela principal (dashboard) estática que o usuário visualizará após o login.
   
-## Relatório: 
+**Relatório:**
 
 | Feature | Autor | Revisor |
 |---------|-------|---------|
@@ -77,7 +78,7 @@ Resumo das iterações e links para os relatórios:
     
 -   **RF03 – Gestão de Vendas:** Desenvolver a tela de Ponto de Venda (PDV), permitindo a seleção de produtos e o registro de novas transações, incluindo o cadastro simplificado de um novo cliente durante o processo.
 
-## Relatório: 
+**Relatório:**
 
 | Feature | Autor | Revisor |
 |---------|-------|---------|
@@ -104,7 +105,7 @@ Resumo das iterações e links para os relatórios:
     
 -   **RF11 – Sistema de Notificações e Alertas**: Exibir alertas importantes, como "Estoque Baixo", diretamente no dashboard principal para ações proativas.
 
-## Relatório:  
+**Relatório:**
 
 | Feature | Autor | Revisor |
 |---------|-------|---------|
@@ -133,6 +134,7 @@ Resumo das iterações e links para os relatórios:
 
 - **RF10 (Configurações Avançadas) – Configurações Gerais:** Implementar telas de configurações gerais que permitam: ativação de tema escuro, recuperação de senha com envio de link por email, e acesso a logs do sistema com paginação e filtros.
 
+**Relatório:**
 
 | Feature | Autor | Revisor |
 |---------|-------|---------|
@@ -143,6 +145,8 @@ Resumo das iterações e links para os relatórios:
 | **Configurações Gerais - Tema Escuro/Claro:** Responsável pela implementação das funcionalidades de ativação de tema escuro, incluindo as telas de configuração e a integração com o banco de dados para persistência dessas preferências do usuário, tanto na versão Web quanto Mobile. | Luiz Felipe | Ítalo Henrik |
 | **Configurações Gerais - Recuperação de Senha e Logs do Sistema:** Responsável por implementar o fluxo de recuperação de senha com envio de link por email, criar a tela de logs do sistema com listagem paginada e filtros de busca, e integrar essas funcionalidades tanto na versão Web quanto Mobile. | Marcos Freire | Douglas Alves |
 
+
+<br><br><br>
 
 ---
 
