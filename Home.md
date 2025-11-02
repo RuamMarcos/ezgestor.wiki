@@ -41,4 +41,4 @@ Este projeto foi desenvolvido como trabalho final da disciplina de **Projeto de 
 
 <br><br>
 
-_“O que não é sistematizado, cedo ou tarde, se perde no caos.” — Peter Drucker_
+> _“O que não é sistematizado, cedo ou tarde, se perde no caos.” — Peter Drucker_
