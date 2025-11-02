@@ -25,38 +25,38 @@ UFT - Curso de Ciências da Computação - Projeto de Sistemas 2025.2
 
 ---
 
-## 🧭 **Sumário**
+## 🧭 Sumário
 
-**[Visão geral](#visão-geral)**
+- [Visão Geral](#visao-geral)
 
-[**1. Desafio Autêntico em um Mercado Dinâmico**](#1.-desafio-autêntico-em-um-mercado-dinâmico)
-* [1.1 Contextualização do Mercado](#1.1-contextualização-do-mercado)
-* [1.2 Dores dos empreendedores](#1.2-dores-dos-empreendedores)
-* [1.3 Consequências da não ação para empreendedores](#1.3-consequências-da-não-ação-para-empreendedores)
-* [1.4 É um problema válido](#1.4-é-um-problema-válido)
-* [1.5 Deficiências das atuais soluções.](#1.5-deficiências-das-atuais-soluções.)
-    * [1.5.1 Problemas com Interface Intuitiva (Usabilidade)](#1.5.1-problemas-com-interface-intuitiva-(usabilidade))
-    * [1.5.2 Serviços Integrados](#1.5.2-serviços-integrados)
+- [1. Desafio Autêntico em um Mercado Dinâmico](#1-desafio-autentico-em-um-mercado-dinamico)
+    - [1.1 Contextualização do Mercado](#11-contextualizacao-do-mercado)
+    - [1.2 Dores dos empreendedores](#12-dores-dos-empreendedores)
+    - [1.3 Consequências da não ação para empreendedores](#13-consequencias-da-nao-acao-para-empreendedores)
+    - [1.4 É um problema válido](#14-e-um-problema-valido)
+    - [1.5 Deficiências das atuais soluções](#15-deficiencias-das-atuais-solucoes)
+        - [1.5.1 Problemas com Interface Intuitiva (Usabilidade)](#151-problemas-com-interface-intuitiva-usabilidade)
+        - [1.5.2 Serviços Integrados](#152-servicos-integrados)
 
-[**2. Uma Ferramenta: Eficiente, Rápida e Acessível**](#2.-uma-ferramenta:-eficiente-rápida-e-com-acessível)
-* [2.1 Descrição da Solução](#2.1-descrição-da-solução)
-* [2.2 Diferenciais](#2.2-diferenciais)
-* [2.3 Análise SWOT/FOFA](#2.3-análise-swot/fofa)
-* [2.4 Projeções de Mercado e Rentabilidade](#2.4-projeções-de-mercado-e-rentabilidade)
-    * [2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)](#2.4.1-análise-de-mercado:-o-tamanho-da-oportunidade-(tam-sam-som))
-    * [2.4.2 Estimativas de Faturamento e Rentabilidade](#2.4.2-estimativas-de-faturamento-e-rentabilidade)
-* [2.5 Conclusão (Financeira)](#2.5-conclusão)
+- [2. Uma Ferramenta: Eficiente, Rápida e Acessível](#2-uma-ferramenta-eficiente-rapida-e-acessivel)
+    - [2.1 Descrição da Solução](#21-descricao-da-solucao)
+    - [2.2 Diferenciais](#22-diferenciais)
+    - [2.3 Análise SWOT/FOFA](#23-analise-swotfofa)
+    - [2.4 Projeções de Mercado e Rentabilidade](#24-projecoes-de-mercado-e-rentabilidade)
+        - [2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)](#241-analise-de-mercado-o-tamanho-da-oportunidade-tam-sam-som)
+        - [2.4.2 Estimativas de Faturamento e Rentabilidade](#242-estimativas-de-faturamento-e-rentabilidade)
+    - [2.5 Conclusão (Financeira)](#25-conclusao-financeira)
 
-[**3. Validação e Oportunidade: Por que agora faz sentido**](#3.-validação-e-oportunidade:-por-que-agora-faz-sentido)
-* [3.1 O Timing Perfeito: A Convergência de Fatores](#3.1-o-timing-perfeito:-a-convergência-de-fatores)
-* [3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas](#3.2-um-projeto-de-impacto-social:-além-da-planilha-de-vendas)
-* [3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível](#3.3-inovação-com-propósito:-resolvendo-dores-reais-com-tecnologia-acessível)
+- [3. Validação e Oportunidade: Por que agora faz sentido](#3-validacao-e-oportunidade-por-que-agora-faz-sentido)
+    - [3.1 O Timing Perfeito: A Convergência de Fatores](#31-o-timing-perfeito-a-convergencia-de-fatores)
+    - [3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas](#32-um-projeto-de-impacto-social-alem-da-planilha-de-vendas)
+    - [3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível](#33-inovacao-com-proposito-resolvendo-dores-reais-com-tecnologia-acessivel)
 
-[**Referências**](#referências)
+- [Referências](#referencias)
 
 ---
 
-# 🌎 **Visão Geral** {#visão-geral}
+# 🌎 Visão Geral
 
 A alta taxa de mortalidade de empresas no Brasil, especialmente entre MEIs e microempresas, está intimamente ligada à má gestão e à falta de preparo financeiro. Apesar do grande número de novos negócios formalizados anualmente, muitos operam com ferramentas fragmentadas e processos manuais. 
 
@@ -66,11 +66,11 @@ O projeto propõe uma solução de gestão empresarial integrada, acessível via
 
 ---
 
-# 🎯 **1. Desafio Autêntico em um Mercado Dinâmico** {#1.-desafio-autêntico-em-um-mercado-dinâmico}
+# 🎯 1. Desafio Autêntico em um Mercado Dinâmico
 
 Este capítulo aprofunda a análise de um problema real e latente no mercado brasileiro: a alta taxa de mortalidade de micro e pequenas empresas devido à gestão ineficiente. Abordaremos a validação desse problema, contextualizando o mercado atual, as dores vivenciadas por empreendedores e as consequências da inação. Além disso, destacaremos as deficiências das soluções existentes, preparando o terreno para a apresentação da nossa proposta inovadora.
 
-### **1.1 Contextualização do Mercado** {#1.1-contextualização-do-mercado}
+### 1.1 Contextualização do Mercado
 
 Empreender no Brasil é como navegar em mar aberto: milhões embarcam, mas poucos possuem os instrumentos corretos. O cenário atual demonstra um mercado intenso, ágil e predominantemente composto por pequenos negócios:
 
@@ -91,7 +91,7 @@ Empreender no Brasil é como navegar em mar aberto: milhões embarcam, mas pouco
 
 O problema está claro: o pequeno empreendedor vende por múltiplos canais, mas opera com ferramentas fragmentadas. Falta integração e automação entre vendas, estoque, financeiro e fiscal, causando rupturas, retrabalho e perda de margem. Num mercado que se renova aos milhares mensalmente, organizar o essencial é a vantagem competitiva imediata.
 
-### **1.2 Dores dos empreendedores** {#1.2-dores-dos-empreendedores}
+### 1.2 Dores dos empreendedores
 
 A jornada empreendedora no Brasil, embora iniciada com entusiasmo, rapidamente esbarra em obstáculos severos. As principais dores relatadas são:
 
@@ -105,7 +105,7 @@ A jornada empreendedora no Brasil, embora iniciada com entusiasmo, rapidamente e
 
 Sem apoio e estrutura, esses desafios tornam-se intransponíveis para muitos.
 
-### **1.3 Consequências da não ação para empreendedores** {#1.3-consequências-da-não-ação-para-empreendedores}
+### 1.3 Consequências da não ação para empreendedores
 
 A ineficiência administrativa gera um ciclo vicioso de perdas:
 
@@ -121,7 +121,7 @@ A ineficiência administrativa gera um ciclo vicioso de perdas:
 * **Frustração com Ferramentas:** Muitos ERPs atuais são percebidos como um "Excel mais bonito", que não resolvem problemas reais como desperdício ou alertas inteligentes.
     * *[(Fonte: Reddit – Empreendedorismo)](https://www.reddit.com/r/empreendedorismo/comments/1i0fqyt?utm_source=chatgpt.com)*
 
-### **1.4 É um problema válido** {#1.4-é-um-problema-válido}
+### 1.4 É um problema válido
 
 Sim, o problema é validado por dados concretos. O empreendedorismo brasileiro cresce, mas enfrenta alta fragilidade na gestão.
 
@@ -130,28 +130,28 @@ Sim, o problema é validado por dados concretos. O empreendedorismo brasileiro c
 
 Estes dados confirmam: há um mercado ativo, mas carente de soluções acessíveis e modernas para garantir sobrevivência e competitividade.
 
-### **1.5 Deficiências das atuais soluções.** {#1.5-deficiências-das-atuais-soluções.}
+### 1.5 Deficiências das atuais soluções
 
 Apesar da existência de soluções, muitas apresentam limitações que comprometem a eficiência da gestão.
 
-#### **1.5.1 Problemas com Interface Intuitiva (Usabilidade)** {#1.5.1-problemas-com-interface-intuitiva-(usabilidade)}
+#### 1.5.1 Problemas com Interface Intuitiva (Usabilidade)
 
 Muitos sistemas falham no básico da usabilidade. Observa-se inconsistência nas nomenclaturas de telas e interfaces visuais poluídas, contrariando o princípio de "estética e design minimalista". Isso atrapalha a clareza e a agilidade, que são determinantes para ferramentas que visam aumentar a produtividade.
 
 > **Relato de usuário:** “A maioria dos sistemas que vejo por aí é cheia de funcionalidades, mas poucos realmente resolvem o que importa no dia a dia de quem empreende.”
 > *(Disponível em [Reddit](https://www.reddit.com/r/empreendedorismo/comments/1jjw4m5/quero_tornar_meu_sistema_realmente_%C3%BAil/), acessado em 16 de Agosto de 2025).*
 
-#### **1.5.2 Serviços Integrados** {#1.5.2-serviços-integrados}
+#### 1.5.2 Serviços Integrados
 
 A fragmentação é um problema crônico. Algumas ferramentas são ótimas em gestão de estoque, mas falham no financeiro. Outras focam em fluxo de caixa e NF-e, mas não possuem um módulo de estoque robusto. E ainda, há aquelas que se destacam em vendas (PDV), mas carecem de relatórios financeiros detalhados ou integração fiscal.
 
 ---
 
-# 💡 **2. Uma Ferramenta: Eficiente, Rápida e Acessível** {#2.-uma-ferramenta:-eficiente-rápida-e-com-acessível}
+# 💡 2. Uma Ferramenta: Eficiente, Rápida e Acessível
 
 Dando continuidade à análise dos levantamentos, este capítulo detalha a solução proposta para a carência de gestão eficiente. Propomos o desenvolvimento de um software inovador, concebido para suprir essas necessidades e, simultaneamente, introduzir diferenciais que nos posicionarão de forma destacada no mercado.
 
-### **2.1 Descrição da Solução** {#2.1-descrição-da-solução}
+### 2.1 Descrição da Solução
 
 A solução consiste em um **sistema integrado de gestão empresarial (ERP)**, acessível via plataforma web e aplicativo mobile. Ele foi desenvolvido para atender de maneira prática e ágil às demandas de micro, pequenas e médias empresas que atuam com vendas, estoque e atendimento.
 
@@ -164,7 +164,7 @@ A plataforma centraliza e automatiza processos essenciais, oferecendo ao gestor 
 
 Trata-se de uma ferramenta robusta e fácil de usar, que otimiza a rotina administrativa e fornece inteligência estratégica para impulsionar o crescimento.
 
-### **2.2 Diferenciais** {#2.2-diferenciais}
+### 2.2 Diferenciais
 
 Nosso projeto destaca-se por uma plataforma unificada que combina tecnologia e simplicidade. Identificando as lacunas das soluções atuais, apresentamos os seguintes diferenciais:
 
@@ -175,7 +175,7 @@ Nosso projeto destaca-se por uma plataforma unificada que combina tecnologia e s
 
 Em síntese, o projeto automatiza tarefas, potencializa a eficiência operacional e fortalece a comunicação com clientes, consolidando-se como ferramenta estratégica para o crescimento sustentável.
 
-### **2.3 Análise SWOT/FOFA** {#2.3-análise-swot/fofa}
+### 2.3 Análise SWOT/FOFA
 
 A análise SWOT (Strengths, Weakness, Opportunities and Threats) / FOFA (Forças, Oportunidades, Fraquezas e Ameaças) é uma ferramenta estratégica essencial. Ela permite avaliar a posição da empresa, identificando pontos fortes e fracos internos, bem como oportunidades e ameaças externas. Este diagnóstico serve para direcionar decisões e desenvolver um plano de ação robusto (SEBRAE, 2013).
 
@@ -190,25 +190,25 @@ A análise SWOT elaborada para nosso sistema evidencia o seguinte:
 
 De forma geral, esta análise fornece uma base estratégica sólida, permitindo priorizar ações que fortaleçam nossas vantagens, mitiguem limitações e aproveitem as oportunidades de adoção digital.
 
-### **2.4 Projeções de Mercado e Rentabilidade** {#2.4-projeções-de-mercado-e-rentabilidade}
+### 2.4 Projeções de Mercado e Rentabilidade
 
 Para dimensionar a oportunidade, realizamos uma análise de mercado detalhada (TAM, SAM, SOM) e projeções financeiras.
 
-#### **2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)** {#2.4.1-análise-de-mercado:-o-tamanho-da-oportunidade-(tam-sam-som)}
+#### 2.4.1 Análise de Mercado: O Tamanho da Oportunidade (TAM, SAM, SOM)
 
 O mercado para sistemas de gestão no Brasil é vasto, especialmente no segmento de MPEs.
 
-##### **2.4.1.1 TAM (Mercado Total Endereçável)** {#2.4.1.1-tam-(mercado-total-endereçável)}
+##### 2.4.1.1 TAM (Mercado Total Endereçável)
 Representa a demanda total. No Brasil, são **+23 milhões de empresas ativas**, sendo 99% PMEs (SEBRAE; Mapa de Empresas). No Tocantins, são mais de 150 mil empresas ativas.
 
-##### **2.4.1.2 SAM (Mercado Endereçável Disponível)** {#2.4.1.2-sam-(mercado-endereçável-disponível)}
+##### 2.4.1.2 SAM (Mercado Endereçável Disponível)
 É a fatia do TAM que nossa solução atende (PMEs de comércio e serviços que precisam de controle de vendas/estoque). Focaremos inicialmente no comércio local do Tocantins.
 
 * **Mercado (Palmas):** A capital concentra aproximadamente **53 mil empresas ativas**.
 * **Nosso Alvo (Palmas):** Setores de comércio e serviços (≈80% do total).
 * **SAM Local:** **42.000 empresas**.
 
-##### **2.4.1.3 SOM (Mercado Obtido Alcançável)** {#2.4.1.3-som-(mercado-obtido-alcançável)}
+##### 2.4.1.3 SOM (Mercado Obtido Alcançável)
 É a porção do SAM que realisticamente podemos capturar nos primeiros anos. Nossa estratégia é conquistar a confiança local antes de expandir.
 
 * **Meta SOM (2 anos):** Conquistar **0,5% do SAM local** (Palmas), o que corresponde a **265 empresas clientes**.
@@ -240,7 +240,7 @@ A tabela a seguir detalha a projeção de crescimento, visando 265 usuários em 
 
 Esta abordagem faseada minimiza riscos, permite crescimento sustentável e cria uma base sólida para a expansão.
 
-#### **2.4.2 Estimativas de Faturamento e Rentabilidade** {#2.4.2-estimativas-de-faturamento-e-rentabilidade}
+#### 2.4.2 Estimativas de Faturamento e Rentabilidade
 
 O desenvolvimento visa suportar inicialmente 10.000 usuários, com produção estimada em um semestre letivo.
 
@@ -308,7 +308,7 @@ Para atingir a receita alvo de R$ 9.570/mês:
 | **Plano Padrão** | **319** |
 | **Plano Avançado** | **192** |
 
-### **2.5 Conclusão (Financeira)** {#2.5-conclusão}
+### 2.5 Conclusão (Financeira)
 
 Considerando a capacidade planejada de 10.000 usuários e um custo fixo de R$ 3.570, a meta de receita de R$ 9.570/mês (incluindo lucro) é altamente viável.
 
@@ -318,11 +318,11 @@ Pontos futuros a explorar incluem gastos variáveis, como campanhas de marketing
 
 ---
 
-# 🌟 **3. Validação e Oportunidade: Por que agora faz sentido** {#3.-validação-e-oportunidade:-por-que-agora-faz-sentido}
+# 🌟 3. Validação e Oportunidade: Por que agora faz sentido
 
 A proposta desta solução transcende a criação de um simples software. Ela representa uma intervenção estratégica no ecossistema de micro e pequenas empresas (MPEs) do Brasil, alinhada a um momento único de transformação digital e ascensão do jovem empreendedor. Argumentamos que nosso projeto é válido por sua viabilidade técnica, de mercado e, principalmente, por seu potencial de impacto social.
 
-### **3.1 O Timing Perfeito: A Convergência de Fatores** {#3.1-o-timing-perfeito:-a-convergência-de-fatores}
+### 3.1 O Timing Perfeito: A Convergência de Fatores
 
 O sucesso de uma inovação depende do seu *timing*. Nossa solução chega na confluência de três tendências macroeconômicas e sociais:
 
@@ -334,7 +334,7 @@ O sucesso de uma inovação depende do seu *timing*. Nossa solução chega na co
 
 Nossa solução se posiciona exatamente na interseção desses três movimentos.
 
-### **3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas** {#3.2-um-projeto-de-impacto-social:-além-da-planilha-de-vendas}
+### 3.2 Um Projeto de Impacto Social: Além da Planilha de Vendas
 
 O impacto da nossa solução se manifesta de forma direta e multiplicadora:
 
@@ -344,7 +344,7 @@ O impacto da nossa solução se manifesta de forma direta e multiplicadora:
 
 * **Geração de Autonomia e Protagonismo Jovem:** Ao simplificar a burocracia, liberamos o tempo do jovem empreendedor para focar no estratégico: inovar e atender o cliente. Fomentamos a autoconfiança e mostramos que é possível construir uma trajetória de sucesso.
 
-### **3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível** {#3.3-inovação-com-propósito:-resolvendo-dores-reais-com-tecnologia-acessível}
+### 3.3 Inovação com Propósito: Resolvendo dores reais com tecnologia acessível
 
 A verdadeira inovação reside em como a tecnologia gera impacto social direto na vida do jovem empreendedor e sua comunidade.
 
@@ -360,6 +360,6 @@ Acreditamos que esta proposta representa uma oportunidade ímpar de investimento
 
 ---
 
-# **Referências** {#referências}
+# Referências
 
 *(Esta seção deve conter a lista formal de todas as fontes citadas no documento, como Sebrae, IBGE, gov.br, Serasa, etc.)*
